@@ -1,12 +1,5 @@
 # cisc 886 cloud project - cloud-based conversational chatbot
 
-[![linkedin](https://img.shields.io/badge/natalie-linkedin-0077b5?style=for-the-badge&logo=linkedin&logocolor=white)](https://www.linkedin.com/in/nataliemonged/)
-[![linkedin](https://img.shields.io/badge/elsayed-linkedin-0077b5?style=for-the-badge&logo=linkedin&logocolor=white)](https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/)
-[![linkedin](https://img.shields.io/badge/manar-linkedin-0077b5?style=for-the-badge&logo=linkedin&logocolor=white)](https://www.linkedin.com/in/manar-elshenawy-/)
-[![linkedin-post](https://img.shields.io/badge/linkedin%20post-0077b5?style=for-the-badge&logo=linkedin&logocolor=white)]()
-[![twitter](https://img.shields.io/badge/x-1da1f2?style=for-the-badge&logo=x&logocolor=white)](https://x.com/aangparker)
-
-
 <p align="center">
   <img src="notebooks/07-web-interface/07-openwebui.png" alt="system architecture diagram" width="80%">
 </p>
@@ -791,15 +784,11 @@ contributions are welcome! if you would like to improve this project, please fol
 
 ## 18. author
 
-- elsayed elmandoh - ai engineer - [linkedin](https://www.linkedin.com/in/nataliemonged/)
-- elsayed elmandoh - ai engineer - [linktree](https://linktr.ee/elsayedelmandoh)
-- elsayed elmandoh - ai engineer - [linkedin](https://www.linkedin.com/in/manar-elshenawy-/)
+elsayed elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
 ---
 
 *project for cisc8868 - cloud computing - queen's university, canada | may 2026*
 
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
