@@ -784,7 +784,7 @@ contributions are welcome! if you would like to improve this project, please fol
 
 ## 18. author
 
-elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
 
 ---
 
@@ -792,4 +792,4 @@ elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsaye
 
 ## Author
 
-elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
