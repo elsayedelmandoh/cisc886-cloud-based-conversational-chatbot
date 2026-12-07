@@ -797,3 +797,9 @@ contributions are welcome! if you would like to improve this project, please fol
 ---
 
 *project for cisc8868 - cloud computing - queen's university, canada | may 2026*
+
+## Author
+
+developed by
+
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
