@@ -786,6 +786,11 @@ contributions are welcome! if you would like to improve this project, please fol
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
 
+### Contributors
+
+- Natalie Monged - [LinkedIn](https://www.linkedin.com/in/nataliemonged/)
+- Manar Elshenawy - [LinkedIn](https://www.linkedin.com/in/manar-elshenawy-/)
+
 ---
 
 *project for cisc8868 - cloud computing - queen's university, canada | may 2026*
