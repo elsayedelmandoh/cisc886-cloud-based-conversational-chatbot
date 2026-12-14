@@ -788,8 +788,8 @@ Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsaye
 
 ### Contributors
 
-- Natalie Monged - [LinkedIn](https://www.linkedin.com/in/nataliemonged/)
-- Manar Elshenawy - [LinkedIn](https://www.linkedin.com/in/manar-elshenawy-/)
+- Natalie Monged - AI graduate, Cairo University - [LinkedIn](https://www.linkedin.com/in/nataliemonged/)
+- Manar Elshenawy - Teaching Assistant, University of East Capital - [LinkedIn](https://www.linkedin.com/in/manar-elshenawy-/)
 
 ---
 
