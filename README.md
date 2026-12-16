@@ -1,4 +1,4 @@
-# cisc 886 cloud project - cloud-based conversational chatbot
+# Cloud Conversational Chatbot - CISC 886
 
 <p align="center">
   <img src="notebooks/07-web-interface/07-openwebui.png" alt="system architecture diagram" width="80%">
@@ -47,7 +47,7 @@ this project is a cloud-based conversational chatbot using aws (ec2, emr, s3) de
 ## 2. project structure
 
 ```
-cisc886-cloud-project/
+cloud-conversational-chatbot/
 ├── app.py                          # main entry point with cli commands
 ├── requirements.txt                # python dependencies
 ├── .env                            # environment variables (secrets)
@@ -174,8 +174,8 @@ cisc886-cloud-project/
 
 1. **clone the repository**:
 ```bash
-git clone <repository-url>
-cd cisc886-cloud-project
+git clone https://github.com/elsayedelmandoh/cloud-conversational-chatbot.git
+cd cloud-conversational-chatbot
 ```
 
 2. **create and activate conda environment**:
@@ -793,4 +793,4 @@ Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsaye
 
 ---
 
-*project for cisc8868 - cloud computing - queen's university, canada | may 2026*
+*project for CISC 886 - cloud computing - queen's university, canada | may 2026*

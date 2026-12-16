@@ -3,7 +3,7 @@
 ## project structure
 
 ```text
-cisc886-cloud-project/
+cloud-conversational-chatbot/
 ├── app.py                          # main entry point with cli commands
 ├── requirements.txt                # python dependencies
 ├── .env                            # environment variables (secrets)
